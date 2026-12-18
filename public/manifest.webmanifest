@@ -1,0 +1,19 @@
+{
+  "name": "Budgetly — smart money for students",
+  "short_name": "Budgetly",
+  "description": "Student finance tracker for Jordan: expenses, subscriptions, budgets and smart insights in JOD.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0e1d",
+  "theme_color": "#4f46e5",
+  "lang": "en",
+  "dir": "auto",
+  "categories": ["finance", "education", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
