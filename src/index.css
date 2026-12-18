@@ -1717,3 +1717,7 @@ button.row:hover {
     transition-duration: 0.01ms !important;
   }
 }
+
+.page-loading {
+  min-height: 60vh;
+}

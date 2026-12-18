@@ -1,0 +1,39 @@
+# Budgetly
+
+> Budgetly is a free, bilingual (English/Arabic) personal-finance web app for university students in Jordan. It tracks spending in Jordanian dinars (JOD), detects forgotten subscriptions, manages budgets and savings goals, simulates Open Finance account linking with sandbox data, and produces plain-language spending insights. It started as a team project at FinTech Rally 2025 (Universities Edition), run by JoPACC through the JOIN Fincubator, and was later rebuilt as a complete, tested app.
+
+- Live app: https://ferasalmomani.github.io/budgetly/ (opens with a demo profile, no sign-up)
+- Source code: https://github.com/FerasAlmomani/budgetly (MIT license)
+- Author's portfolio: https://ferasalmomani.github.io/portfolio/
+
+## Features
+
+- Dashboard: balance, spending against the monthly budget, "safe to spend per day" until the next allowance, savings-goal progress, a 6-month income/spending trend, a category donut chart, upcoming bills and top insights.
+- Transactions: add, edit and delete across 9 student categories (Food, Transport, Uni fees, Books, Subscriptions, Entertainment, Shopping, Bills, Other), with search, filters, merchant auto-categorisation and CSV import/export (including typical bank exports).
+- Subscriptions manager: detects weekly, monthly and yearly recurring charges, shows monthly and annual cost and renewal dates, and flags overlapping plans, rarely used plans and price increases.
+- Account linking (simulated Open Finance): Jordanian banks, e-wallets (Orange Money, Zain Cash, Dinarak) and CliQ aliases, with a read-only consent screen and a sandbox OTP step. Clearly labelled as demo data.
+- Smart insights: a rule-based engine that runs in the browser (spending pace, category spikes, budget alerts at 80% and 100%, subscription waste, savings-goal projections, top merchant).
+- Optional AI summary through any OpenAI-compatible endpoint with the user's own key; only aggregated totals are sent.
+- Budgets and savings goals with progress bars, rings and deadlines.
+- English and Arabic with full right-to-left layout and Arabic number formatting.
+- Installable PWA with offline support. All data stays in the browser (localStorage).
+- Accessibility: semantic landmarks, skip link, labelled controls, focus-trapped dialogs, reduced-motion support, light/dark/system themes.
+
+## Tech stack
+
+- React 19, TypeScript, Vite
+- Chart.js via react-chartjs-2, lucide icons
+- Hand-written CSS with design tokens (no UI framework)
+- Vitest unit tests (insights engine, subscription detection, CSV), oxlint
+- GitHub Actions CI that tests, builds and deploys to GitHub Pages
+
+## Team
+
+- Feras Almomani: author of this rebuild (https://ferasalmomani.github.io/portfolio/, https://github.com/FerasAlmomani, https://www.linkedin.com/in/feras-almomani)
+- Original FinTech Rally 2025 teammates: Mohammad Alwedyan, Bahaa Alkhateeb, Wesam Alomari
+
+## Links
+
+- [Live app](https://ferasalmomani.github.io/budgetly/)
+- [Source code and README](https://github.com/FerasAlmomani/budgetly)
+- [Feras Almomani's portfolio](https://ferasalmomani.github.io/portfolio/)

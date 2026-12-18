@@ -1,5 +1,5 @@
 import { CalendarDays, PiggyBank, ShoppingCart, Wallet, Inbox } from 'lucide-react'
-import { CategoryDonut, TrendChart } from '../components/Charts'
+import { lazy, Suspense } from 'react'
 import { InsightCard } from '../components/InsightCard'
 import { CategoryAvatar, Progress } from '../components/ui'
 import { useApp } from '../context'
@@ -7,6 +7,11 @@ import { balance, byCategory, inMonth, incomeInMonth, lastMonths, spendInMonth, 
 import { openTransaction } from '../lib/bus'
 import { daysBetween, formatDate, monthKey, monthLabel, parseISODate, toISODate } from '../lib/format'
 import type { CategoryId } from '../types'
+
+// Chart.js is the heaviest dependency, so the charts load in a separate chunk
+// after the dashboard shell has painted. Placeholders reserve the same height.
+const TrendChart = lazy(() => import('../components/Charts').then((m) => ({ default: m.TrendChart })))
+const CategoryDonut = lazy(() => import('../components/Charts').then((m) => ({ default: m.CategoryDonut })))
 
 export function Dashboard() {
   const { state, t, money, insights, subscriptions, today } = useApp()
@@ -122,7 +127,9 @@ export function Dashboard() {
           <div className="card-head">
             <h2>{t('dash.trend')}</h2>
           </div>
-          <TrendChart labels={trend.labels} spend={trend.spend} income={trend.income} />
+          <Suspense fallback={<div className="chart-box" />}>
+            <TrendChart labels={trend.labels} spend={trend.spend} income={trend.income} />
+          </Suspense>
         </section>
 
         <section className="card span-5">
@@ -131,7 +138,9 @@ export function Dashboard() {
             <span className="badge">{monthLabel(thisKey, lang, 'long')}</span>
           </div>
           {cats.length ? (
-            <CategoryDonut data={cats} total={spent} />
+            <Suspense fallback={<div className="donut-wrap"><div className="donut-box" /></div>}>
+              <CategoryDonut data={cats} total={spent} />
+            </Suspense>
           ) : (
             <div className="empty">
               <Inbox size={36} />

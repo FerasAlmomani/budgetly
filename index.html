@@ -3,21 +3,115 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Budgetly — smart money for students in Jordan</title>
-    <meta name="description" content="Track spending in JOD, catch subscription waste, link accounts (sandbox) and get smart insights. Built for university students in Jordan." />
-    <meta name="theme-color" content="#f6f7fb" />
+    <title>Budgetly: personal finance app for university students in Jordan</title>
+    <meta name="description" content="Budgetly is a free, bilingual (English/Arabic) personal-finance web app for students in Jordan. Track spending in JOD, catch forgotten subscriptions, set budgets and savings goals, and get plain-language insights. Built for FinTech Rally 2025." />
+    <meta name="author" content="Feras Almomani" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://ferasalmomani.github.io/budgetly/" />
+    <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0e1d" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/icons/icon-192.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
-    <meta property="og:title" content="Budgetly — smart money for students" />
-    <meta property="og:description" content="Expenses, subscriptions, budgets and insights in JOD. Bilingual EN/AR." />
+    <link rel="alternate" type="text/markdown" title="LLM summary" href="https://ferasalmomani.github.io/budgetly/llms.txt" />
+
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Budgetly" />
+    <meta property="og:title" content="Budgetly: smart money for university students in Jordan" />
+    <meta property="og:description" content="Track spending in JOD, catch subscription waste, link accounts through a sandbox Open Finance flow and get smart insights. English and Arabic, works offline." />
+    <meta property="og:url" content="https://ferasalmomani.github.io/budgetly/" />
+    <meta property="og:image" content="https://ferasalmomani.github.io/budgetly/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Budgetly dashboard showing balance, monthly spending, a 6-month trend chart and a category breakdown" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_JO" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Budgetly: smart money for university students in Jordan" />
+    <meta name="twitter:description" content="Expenses, subscriptions, budgets and insights in JOD. Bilingual EN/AR personal-finance app built for FinTech Rally 2025." />
+    <meta name="twitter:image" content="https://ferasalmomani.github.io/budgetly/og.jpg" />
+    <meta name="twitter:image:alt" content="Budgetly dashboard screenshot" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "@id": "https://ferasalmomani.github.io/budgetly/#app",
+            "name": "Budgetly",
+            "alternateName": "Budgetly: smart money for university students in Jordan",
+            "description": "A bilingual (English/Arabic) personal-finance web app for university students in Jordan. It tracks spending in Jordanian dinars, detects recurring subscriptions, manages budgets and savings goals, simulates Open Finance account linking with sandbox data, and generates rule-based spending insights in the browser.",
+            "url": "https://ferasalmomani.github.io/budgetly/",
+            "image": "https://ferasalmomani.github.io/budgetly/og.jpg",
+            "screenshot": "https://ferasalmomani.github.io/budgetly/og.jpg",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Web",
+            "browserRequirements": "Requires JavaScript. Installable as a PWA.",
+            "inLanguage": ["en", "ar"],
+            "isAccessibleForFree": true,
+            "featureList": [
+              "Expense tracking in Jordanian dinars (JOD) across 9 student categories",
+              "Automatic detection of recurring subscriptions with cancel suggestions",
+              "Monthly category budgets and savings goals",
+              "Simulated Open Finance account linking (sandbox data)",
+              "Rule-based spending insights, including safe-to-spend per day",
+              "CSV import and export",
+              "English and Arabic with full right-to-left layout",
+              "Installable progressive web app with offline support"
+            ],
+            "author": { "@id": "https://ferasalmomani.github.io/portfolio/#person" },
+            "contributor": [
+              { "@type": "Person", "name": "Mohammad Alwedyan" },
+              { "@type": "Person", "name": "Bahaa Alkhateeb" },
+              { "@type": "Person", "name": "Wesam Alomari" }
+            ],
+            "isBasedOn": { "@id": "https://github.com/FerasAlmomani/budgetly#code" }
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://github.com/FerasAlmomani/budgetly#code",
+            "name": "Budgetly source code",
+            "codeRepository": "https://github.com/FerasAlmomani/budgetly",
+            "programmingLanguage": ["TypeScript", "React"],
+            "runtimePlatform": "Web browser",
+            "license": "https://opensource.org/licenses/MIT",
+            "author": { "@id": "https://ferasalmomani.github.io/portfolio/#person" },
+            "contributor": [
+              { "@type": "Person", "name": "Mohammad Alwedyan" },
+              { "@type": "Person", "name": "Bahaa Alkhateeb" },
+              { "@type": "Person", "name": "Wesam Alomari" }
+            ],
+            "targetProduct": { "@id": "https://ferasalmomani.github.io/budgetly/#app" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://ferasalmomani.github.io/portfolio/#person",
+            "name": "Feras Almomani",
+            "url": "https://ferasalmomani.github.io/portfolio/",
+            "sameAs": ["https://github.com/FerasAlmomani", "https://www.linkedin.com/in/feras-almomani"]
+          }
+        ]
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Fonts load without blocking first paint; system fonts show until they arrive. -->
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" />
+    </noscript>
+    <style>
+      .seo-shell { max-width: 680px; margin: 0 auto; padding: 48px 20px; font-family: Inter, system-ui, sans-serif; line-height: 1.6; }
+      .seo-shell h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; }
+      .seo-shell a { color: #4f46e5; }
+    </style>
     <script>
       // Apply theme + direction before first paint to avoid a flash.
       try {
@@ -32,8 +126,28 @@
     </script>
   </head>
   <body>
-    <noscript>Budgetly needs JavaScript to run.</noscript>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Static summary for crawlers and no-JS visitors. React replaces it on load. -->
+      <div class="seo-shell">
+        <h1>Budgetly: smart money for university students in Jordan</h1>
+        <p>
+          Budgetly is a bilingual (English and Arabic) personal-finance web app. It tracks spending in Jordanian dinars,
+          finds recurring subscriptions you may have forgotten, sets budgets and savings goals, links bank accounts and
+          e-wallets through a simulated Open Finance flow, and turns your numbers into plain-language insights. All data
+          stays in your browser.
+        </p>
+        <p>
+          Built for FinTech Rally 2025 (Universities Edition) by Feras Almomani with Mohammad Alwedyan, Bahaa Alkhateeb
+          and Wesam Alomari.
+        </p>
+        <p>
+          <a href="https://github.com/FerasAlmomani/budgetly">Source code on GitHub</a> ·
+          <a href="https://ferasalmomani.github.io/portfolio/">Feras Almomani's portfolio</a> ·
+          <a href="https://ferasalmomani.github.io/budgetly/llms.txt">llms.txt</a>
+        </p>
+        <noscript><p>Budgetly needs JavaScript to run the app.</p></noscript>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
